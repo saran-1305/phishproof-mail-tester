@@ -1,0 +1,22 @@
+﻿# Node / Vite
+node_modules/
+dist/
+.build/
+.cache/
+.vite/
+coverage/
+*.log
+npm-debug.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Env / local data
+.env
+.env.*.local
+*.local
+
+# Misc
+*.sqlite
